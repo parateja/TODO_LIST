@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Smart Todo List</title>
+
+<link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- THEME TOGGLE BUTTON -->
+    <button id="themeToggle" class="theme-btn">
+      <span id="themeIcon"> 🌙 </span>
+    </button>
+
+    <!-- CONTAINER -->
+    <div class="container">
+      <h1>📋 Smart Todo List</h1>
+
+      <!-- INPUT -->
+      <div class="input-section">
+        <input id="taskInput" type="text" placeholder="Enter your task..." />
+
+        <button id="addBtn">Add</button>
+      </div>
+
+      <!-- FILTER -->
+      <div class="filters">
+        <button onclick="setFilter('all')">All</button>
+
+        <button onclick="setFilter('completed')">Completed</button>
+
+        <button onclick="setFilter('pending')">Pending</button>
+      </div>
+
+      <!-- STATS -->
+      <div class="stats">
+        <p>Total: <span id="totalCount">0</span></p>
+
+        <p>Completed: <span id="completedCount">0</span></p>
+
+        <p>Pending: <span id="pendingCount">0</span></p>
+      </div>
+
+      <!-- ACTIONS -->
+      <div class="actions">
+        <button onclick="undo()">Undo</button>
+
+        <button onclick="redo()">Redo</button>
+
+        <button onclick="clearAll()">Clear All</button>
+      </div>
+
+      <!-- LIST -->
+      <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
